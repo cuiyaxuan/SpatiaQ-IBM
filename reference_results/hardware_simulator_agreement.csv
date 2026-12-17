@@ -1,0 +1,2 @@
+n,qpu_raw_vs_ideal_label_agreement,qpu_hybrid_vs_ideal_label_agreement,classifier_fallback_fraction,topup_fraction,mean_valid_fraction,mean_conditional_tvd
+8360,1.0,0.9233253588516747,0.5150717703349282,0.09569377990430622,0.36597170305023924,0.4024777054672061
